@@ -1,0 +1,9 @@
+tensorflow>=2.15
+pandas
+numpy
+scikit-learn
+pillow
+matplotlib
+jupyter
+ipykernel
+EOF

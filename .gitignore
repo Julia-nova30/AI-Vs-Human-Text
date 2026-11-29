@@ -1,0 +1,15 @@
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*.zip
+*.tar.gz
+.DS_Store
+Thumbs.db
