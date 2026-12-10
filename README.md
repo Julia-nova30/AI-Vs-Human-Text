@@ -13,11 +13,11 @@
 ## Данные(Data)
 Для запуска ноутбуков скачайте данные и положите их в папку data:
 - **AI vs Human text** [Ссылка на Kaggle](https://www.kaggle.com/datasets/shanegerami/ai-vs-human-text)(файл AI_Human.csv)
-- **HASYv2**[Ссылка на Kaggle](https://www.kaggle.com/datasets/guru001/hasyv2)(распаковать так, чтобы была папка hasy-data и файлы csv)
-- **MNIST**скачается автоматически при запуске ноутбука 03_mnist_cnn.ipynb(через torchvision)
+- **HASYv2** [Ссылка на Kaggle](https://www.kaggle.com/datasets/guru001/hasyv2)(распаковать так, чтобы была папка hasy-data и файлы csv)
+- **MNIST** скачается автоматически при запуске ноутбука 03_mnist_cnn.ipynb(через torchvision)
 
 ## Установка и запуск
-python -m venv .venv
-source .venv/bin/activate   #Для Windows .venv\Scripts\activate
-pip install -r requirements.txt
-jupyter notebook
+- python -m venv .venv
+- source .venv/bin/activate   #Для Windows .venv\Scripts\activate
+- pip install -r requirements.txt
+- jupyter notebook
