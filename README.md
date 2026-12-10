@@ -17,6 +17,7 @@
 - **MNIST** скачается автоматически при запуске ноутбука 03_mnist_cnn.ipynb(через torchvision)
 
 ## Установка и запуск
+- git clone https://github.com/Julia-nova30/AI-Vs-Human-Text.git
 - python -m venv .venv
 - source .venv/bin/activate   #Для Windows .venv\Scripts\activate
 - pip install -r requirements.txt
